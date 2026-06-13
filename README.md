@@ -1,50 +1,16 @@
-Wallet KYC MERN Task
+# React + Vite
 
-Simple MERN assignment project with JWT auth, OTP login, mock KYC, wallet balance, and transaction history.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Tech used
+Currently, two official plugins are available:
 
-Node.js
-Express.js
-MongoDB
-Mongoose
-React
-Vite
-Tailwind CSS
-JWT
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Setup
+## React Compiler
 
-Install dependencies
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-npm run install:all
+## Expanding the ESLint configuration
 
-Create backend env file
-
-Copy backend/.env.example to backend/.env
-
-Start MongoDB locally
-
-Default connection:
-
-mongodb://127.0.0.1:27017/wallet_kyc_task
-
-Run the app
-
-npm run dev
-
-Frontend:
-
-http://localhost:5173
-
-Backend:
-
-http://localhost:5000
-
-Notes
-
-OTP is mocked and returned in the API response for demo use.
-
-KYC is mocked. It accepts a 12 digit Aadhaar number and marks the user as verified.
-
-No real payment, SMS, or UIDAI service is used.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
